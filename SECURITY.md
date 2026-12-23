@@ -1,7 +1,7 @@
 # Security Policy
 
 This policy covers Mac Tools and the apps it installs: DockPeek, ScreenWren,
-ScrollSplit, and LinkRoutes.
+ScrollSplit, LinkRoutes, StayLit, MixBar, RightHere, Latent, and Sift.
 
 ## Report a vulnerability
 
